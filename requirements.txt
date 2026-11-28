@@ -1,3 +1,4 @@
+cat > requirements.txt <<'EOF'
 streamlit
 pandas
 numpy
@@ -7,9 +8,9 @@ openai-whisper
 gTTS
 deep-translator
 soundfile
-scikit-learn
 scipy
 torch
-torchaudio
 transformers
 sentencepiece
+librosa
+EOF
