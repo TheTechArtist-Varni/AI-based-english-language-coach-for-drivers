@@ -1,7 +1,7 @@
 # Multilingual GenAI Driver English Coach
 
 Starter implementation for macOS / Apple Silicon.
-URL: https://ai-based-english-language-coach-for-drivers-hoi5kcmqqcsu2tmqja.streamlit.app/
+URL: https://erfet9jmo2keuuy6idemtu.streamlit.app/
 
 
 ## What works in this MVP
