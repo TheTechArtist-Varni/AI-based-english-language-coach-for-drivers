@@ -1,4 +1,3 @@
-cat > requirements.txt <<'EOF'
 streamlit
 pandas
 numpy
@@ -13,4 +12,3 @@ torch
 transformers
 sentencepiece
 librosa
-EOF
