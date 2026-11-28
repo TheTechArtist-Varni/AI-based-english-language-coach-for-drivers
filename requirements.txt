@@ -9,6 +9,7 @@ deep-translator
 soundfile
 scipy
 torch
+torchvision
 transformers
 sentencepiece
 librosa
