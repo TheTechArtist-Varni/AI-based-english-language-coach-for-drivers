@@ -1,3 +1,4 @@
+groq
 streamlit>=1.40
 openai-whisper
 torch
