@@ -11,3 +11,5 @@ scikit-learn
 scipy
 torch
 torchaudio
+transformers
+sentencepiece
