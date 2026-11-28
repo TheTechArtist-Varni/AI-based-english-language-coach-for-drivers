@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 plotly
 groq
 streamlit>=1.40
